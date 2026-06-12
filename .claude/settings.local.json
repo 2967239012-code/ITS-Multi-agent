@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(cd /d \"D:\\\\Python\\\\ITS-多智能体\")",
+      "Bash(dir /b)",
+      "Bash(dir D:\\\\Python\\\\ITS-多智能体 *)"
+    ]
+  }
+}
